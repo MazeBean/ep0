@@ -1,0 +1,5 @@
+[mcp_servers.vitality]
+url = "https://gizmo-wheat.vercel.app/api/mcp/mcp"
+
+[mcp_servers.vitality.http_headers]
+Authorization = "Bearer a-post-nuclear-role-playing-game"
